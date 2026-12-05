@@ -57,7 +57,7 @@
       <button id="parsePasteBtn">解析粘贴内容</button>
     </section>
     <section class="card lyrics-card">
-      <div class="section-head"><h2>歌词时间轴</h2><button id="addLineBtn">＋ 添加一句</button></div>
+      <div class="section-head"><h2>歌词时间轴</h2><div><button id="simplifyBtn" type="button">繁体转简体</button> <button id="undoSimplifyBtn" type="button" hidden>撤销转换</button> <button id="addLineBtn">＋ 添加一句</button></div></div>
       <div id="lyricsEditor" class="lyrics-editor"></div>
     </section>
   </main>
@@ -86,5 +86,6 @@
   <div id="toast" class="toast"></div>
   <script src="app.js"></script>
   <script src="discover.js"></script>
+  <script src="simplify.js"></script>
 </body>
 </html>
